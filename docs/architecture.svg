@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1020" viewBox="0 0 1400 1020"><rect width="100%" height="100%" fill="#fafaff"/><defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#a19ab6"/></marker></defs>
+<text x="700" y="48" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#35304a">MedXAI: modular research frontend architecture</text>
+<rect x="430" y="85" width="540" height="85" rx="15" fill="#f0edff" stroke="#ded8ee" stroke-width="2"/>
+<text x="700.0" y="120.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#35304a">App shell</text>
+<text x="700.0" y="157.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="400" fill="#888198">Navigation and feature composition</text>
+<rect x="30" y="240" width="200" height="95" rx="15" fill="#ffffff" stroke="#ded8ee" stroke-width="2"/>
+<text x="130.0" y="280.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#35304a">Overview</text>
+<text x="130.0" y="317.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="400" fill="#888198">Research scope</text>
+<rect x="258" y="240" width="200" height="95" rx="15" fill="#ffffff" stroke="#ded8ee" stroke-width="2"/>
+<text x="358.0" y="280.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#35304a">Viewer</text>
+<text x="358.0" y="317.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="400" fill="#888198">Masks + XAI</text>
+<rect x="486" y="240" width="200" height="95" rx="15" fill="#ffffff" stroke="#ded8ee" stroke-width="2"/>
+<text x="586.0" y="280.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#35304a">Experiments</text>
+<text x="586.0" y="317.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="400" fill="#888198">Run records</text>
+<rect x="714" y="240" width="200" height="95" rx="15" fill="#ffffff" stroke="#ded8ee" stroke-width="2"/>
+<text x="814.0" y="280.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#35304a">Projects</text>
+<text x="814.0" y="317.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="400" fill="#888198">Research tracks</text>
+<rect x="942" y="240" width="200" height="95" rx="15" fill="#ffffff" stroke="#ded8ee" stroke-width="2"/>
+<text x="1042.0" y="280.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#35304a">Tasks</text>
+<text x="1042.0" y="317.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="400" fill="#888198">Research plan</text>
+<rect x="1170" y="240" width="200" height="95" rx="15" fill="#ffffff" stroke="#ded8ee" stroke-width="2"/>
+<text x="1270.0" y="280.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#35304a">Profile</text>
+<text x="1270.0" y="317.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="400" fill="#888198">Local researcher</text>
+<polyline points="700,170 700,200 130,200 130,240" fill="none" stroke="#a19ab6" stroke-width="3" marker-end="url(#arrow)"/>
+<polyline points="700,200 358,200 358,240" fill="none" stroke="#a19ab6" stroke-width="3" marker-end="url(#arrow)"/>
+<polyline points="700,200 586,200 586,240" fill="none" stroke="#a19ab6" stroke-width="3" marker-end="url(#arrow)"/>
+<polyline points="700,200 814,200 814,240" fill="none" stroke="#a19ab6" stroke-width="3" marker-end="url(#arrow)"/>
+<polyline points="700,200 1042,200 1042,240" fill="none" stroke="#a19ab6" stroke-width="3" marker-end="url(#arrow)"/>
+<polyline points="700,200 1270,200 1270,240" fill="none" stroke="#a19ab6" stroke-width="3" marker-end="url(#arrow)"/>
+<polyline points="130,335 130,380 700,380 700,425" fill="none" stroke="#a19ab6" stroke-width="3" marker-end="url(#arrow)"/>
+<polyline points="358,335 358,380 700,380 700,425" fill="none" stroke="#a19ab6" stroke-width="3" marker-end="url(#arrow)"/>
+<polyline points="586,335 586,380 700,380 700,425" fill="none" stroke="#a19ab6" stroke-width="3" marker-end="url(#arrow)"/>
+<polyline points="814,335 814,380 700,380 700,425" fill="none" stroke="#a19ab6" stroke-width="3" marker-end="url(#arrow)"/>
+<polyline points="1042,335 1042,380 700,380 700,425" fill="none" stroke="#a19ab6" stroke-width="3" marker-end="url(#arrow)"/>
+<polyline points="1270,335 1270,380 700,380 700,425" fill="none" stroke="#a19ab6" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="300" y="425" width="800" height="110" rx="15" fill="#f0edff" stroke="#ded8ee" stroke-width="2"/>
+<text x="700.0" y="473.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#35304a">WorkspaceProvider + ImagingProvider</text>
+<text x="700.0" y="510.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="400" fill="#888198">Metadata Context / ephemeral image Context</text>
+<polyline points="500,535 500,590" fill="none" stroke="#a19ab6" stroke-width="3" marker-end="url(#arrow)"/>
+<polyline points="900,535 900,590" fill="none" stroke="#a19ab6" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="130" y="590" width="620" height="105" rx="15" fill="#ffffff" stroke="#ded8ee" stroke-width="2"/>
+<text x="440.0" y="635.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#35304a">Pure reducer + segmentation domain</text>
+<text x="440.0" y="672.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="400" fill="#888198">Logistic baseline / Integrated Gradients / metrics</text>
+<rect x="810" y="590" width="470" height="105" rx="15" fill="#ffffff" stroke="#ded8ee" stroke-width="2"/>
+<text x="1045.0" y="635.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#35304a">Shared API adapter</text>
+<text x="1045.0" y="672.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="400" fill="#888198">fetch / JSON / HTTP error handling</text>
+<polyline points="1045,695 1045,750" fill="none" stroke="#a19ab6" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="810" y="750" width="470" height="95" rx="15" fill="#ffffff" stroke="#ded8ee" stroke-width="2"/>
+<text x="1045.0" y="790.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#35304a">Mock REST API</text>
+<text x="1045.0" y="827.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="400" fill="#888198">Node HTTP / validation / run metadata</text>
+<polyline points="1045,845 1045,900" fill="none" stroke="#a19ab6" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="810" y="900" width="470" height="80" rx="15" fill="#ffffff" stroke="#ded8ee" stroke-width="2"/>
+<text x="1045.0" y="933.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#35304a">JSON file persistence</text>
+<text x="1045.0" y="970.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="400" fill="#888198">Metadata only / atomic file replacement</text>
+<text x="340" y="803" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="400" fill="#35304a">Images remain in browser memory.</text>
+<text x="340" y="843" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="400" fill="#35304a">Local raster / masks / external result import.</text>
+<text x="340" y="883" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="400" fill="#35304a">Future U-Net inference is not bundled.</text>
+</svg>

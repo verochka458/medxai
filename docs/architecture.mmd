@@ -1,0 +1,20 @@
+flowchart TB
+  App[App shell and research navigation]
+  App --> Viewer[Segmentation container]
+  App --> Runs[Experiments]
+  App --> Planning[Research projects and tasks]
+  App --> Overview[Dissertation overview]
+  App --> Method[Method and evidence]
+  Viewer --> ImageState[ImagingProvider: image / result / threshold]
+  Overview --> ImageState
+  ImageState --> Domain[Pure segmentation math: logistic baseline / IG / Dice / IoU]
+  Viewer --> Canvas[ImagePanel canvas presenter]
+  Viewer --> Imports[Local raster / reference / external result JSON]
+  Viewer --> Workspace[WorkspaceProvider and reducer]
+  Runs --> Workspace
+  Planning --> Workspace
+  Overview --> Workspace
+  Workspace --> Adapter[Shared fetch adapter]
+  Adapter -->|HTTP JSON metadata only| API[Node mock REST API and validation]
+  API --> Store[(Local JSON metadata store)]
+  External[Future trained U-Net service: NOT included] -.->|Export matching probabilities and attribution JSON| Imports
